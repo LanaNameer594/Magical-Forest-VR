@@ -4,6 +4,10 @@
 
 Designed and developed in collaboration with Dr. Sohail Dadhal and MCM Agency at the American University of Sharjah (AUS).
 
+## Project Demo
+
+[Watch the Website Demonstration](https://drive.google.com/file/d/1L86ayCQtnQbCL3NKWTKix2Sr1KFxbYqQ/view?usp=sharing)
+
 ## Project Overview
 
 Magical Forest VR is an academic initiative that combines immersive storytelling, virtual reality, and environmental education to encourage young people to engage with climate action.
